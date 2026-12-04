@@ -2,8 +2,8 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-03T22:10:32.646777+00:00
-- Latest market date: 2026-12-03
+- Fetch time UTC: 2026-12-04T11:35:28.904336+00:00
+- Latest market date: 2026-12-04
 - Overall data freshness: Fresh
 - Missing fields: none
 - Stale fields: none
@@ -21,7 +21,7 @@
 |---|---:|---:|---:|---:|---|
 | US 10Y yield | 5.070% | 16.0 bp | 16.0 bp | 30.0 bp | Long-end rate pressure |
 | US 30Y yield | 5.420% | 12.0 bp | 14.0 bp | 17.0 bp | Term premium / fiscal supply pressure |
-| DXY | 105.05 | 1.33% | 3.48% | 6.36% | Dollar pressure |
+| DXY | 105.23 | 1.17% | 3.62% | 6.20% | Dollar pressure |
 | SPY | 739.18 | 3.14% | -3.60% | -2.80% | Broad risk asset |
 | QQQ | 672.16 | 6.03% | -2.86% | -6.07% | High-duration growth |
 | IWM | 276.71 | 2.92% | -2.57% | -4.54% | Small-cap financing sensitivity |
@@ -58,7 +58,7 @@
 
 - Used: **True**
 - Method: Student-t observation filter + Markov transition smoothing
-- Usable rows: 1269
+- Usable rows: 1270
 - Available feature count: 13
 - Top statistical regime: R2
 - Warnings: State R2 has only 5 pseudo-labeled rows; using global robust scale.
@@ -74,8 +74,8 @@
 
 - Used: **True**
 - Risk level: **low**
-- Risk score: **13.7%**
-- Robust distance: 1.09
+- Risk score: **13.5%**
+- Robust distance: 1.07
 - Stress votes: 1/8
 - Warnings: none
 

@@ -1,5 +1,5 @@
 {
-  "fetch_time_utc": "2026-12-03T22:10:32.646777+00:00",
+  "fetch_time_utc": "2026-12-04T11:35:28.904336+00:00",
   "previous_regime": "R2",
   "features": {
     "us2y_level": 4.86,
@@ -21,10 +21,10 @@
     "ig_oas_5d_change_bp": -5.000000000000004,
     "ig_oas_20d_change_bp": 2.9999999999999916,
     "ig_oas_60d_change_bp": 12.99999999999999,
-    "dxy_latest": 105.0469970703125,
-    "dxy_5d_return": 1.3282520745521387,
-    "dxy_20d_return": 3.4843807109128377,
-    "dxy_60d_return": 6.355169222015689,
+    "dxy_latest": 105.22899627685547,
+    "dxy_5d_return": 1.1719970345047903,
+    "dxy_20d_return": 3.6228391083578337,
+    "dxy_60d_return": 6.195378106616567,
     "spy_latest": 739.1799926757812,
     "spy_5d_return": 3.1365955191662964,
     "spy_20d_return": -3.6032400426157962,
@@ -68,41 +68,41 @@
         "group": "fred",
         "source": "FRED:DGS2",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "us10y": {
         "group": "fred",
         "source": "FRED:DGS10",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "us30y": {
         "group": "fred",
         "source": "FRED:DGS30",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "hy_oas": {
         "group": "fred",
         "source": "FRED:BAMLH0A0HYM2",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "ig_oas": {
         "group": "fred",
         "source": "FRED:BAMLC0A0CM",
         "latest_date": "2026-12-02",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "dxy": {
         "group": "yahoo",
         "source": "Yahoo:DX-Y.NYB",
-        "latest_date": "2026-12-03",
+        "latest_date": "2026-12-04",
         "freshness": "Fresh",
         "error": null
       },
@@ -165,7 +165,7 @@
     },
     "missing": [],
     "stale": [],
-    "latest_market_date": "2026-12-03",
+    "latest_market_date": "2026-12-04",
     "overall_freshness": "Fresh"
   },
   "rule_classification": {
@@ -208,10 +208,10 @@
   },
   "student_t_filter": {
     "probability": {
-      "R0": 0.00010678617061042838,
-      "R1": 0.0014465690752754588,
-      "R2": 0.9984465569934994,
-      "R3": 8.776061485203324e-08
+      "R0": 9.72560856468861e-05,
+      "R1": 0.0014231261351831338,
+      "R2": 0.9984795354209796,
+      "R3": 8.235819044779583e-08
     },
     "diagnostics": {
       "method": "Student-t observation filter + Markov transition smoothing",
@@ -221,7 +221,7 @@
       "warnings": [
         "State R2 has only 5 pseudo-labeled rows; using global robust scale."
       ],
-      "usable_rows": 1269,
+      "usable_rows": 1270,
       "available_features": [
         "us10y_20d_change_bp",
         "us30y_20d_change_bp",
@@ -239,15 +239,15 @@
       ],
       "pseudo_label_counts": {
         "R0": 359,
-        "R1": 749,
+        "R1": 750,
         "R2": 5,
         "R3": 156
       },
       "latest_log_likelihood": {
-        "R0": -42.26116823618578,
-        "R1": -40.23975625949333,
-        "R2": -34.44722948436774,
-        "R3": -50.58322686220151
+        "R0": -42.425515493810465,
+        "R1": -40.329444457511165,
+        "R2": -34.52038917310725,
+        "R3": -50.71976735429318
       },
       "top_regime": "R2"
     }
@@ -255,9 +255,9 @@
   "change_point": {
     "method": "robust trailing-window abnormality score",
     "used": true,
-    "risk_score": 0.13693667595201947,
+    "risk_score": 0.13487318397797185,
     "risk_level": "low",
-    "distance": 1.0880435622576043,
+    "distance": 1.0710840652098268,
     "warnings": [],
     "stress_vote_count": 1,
     "stress_vote_total": 8,
@@ -279,10 +279,10 @@
   },
   "ensemble": {
     "probability": {
-      "R0": 0.15113099608855457,
-      "R1": 0.2814571933038577,
-      "R2": 0.434890887573599,
-      "R3": 0.1325209230339887
+      "R0": 0.15116527991859835,
+      "R1": 0.2814687318495965,
+      "R2": 0.43482443189880327,
+      "R3": 0.13254155633300188
     },
     "top_regime": "R2",
     "weights": {
@@ -291,10 +291,10 @@
       "change": 0.1
     },
     "change_risk_prior": {
-      "R0": 0.3553513983286365,
-      "R1": 0.32767569916431827,
-      "R2": 0.13066657010224722,
-      "R3": 0.18630633240479808
+      "R0": 0.35572282688396506,
+      "R1": 0.32786141344198255,
+      "R2": 0.1299030780718496,
+      "R3": 0.18651268160220283
     }
   },
   "alerts": {
