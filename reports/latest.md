@@ -2,7 +2,7 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-04T11:35:28.904336+00:00
+- Fetch time UTC: 2026-12-05T04:33:37.326182+00:00
 - Latest market date: 2026-12-04
 - Overall data freshness: Fresh
 - Missing fields: none
@@ -10,8 +10,8 @@
 
 ## 2. Current Regime Conclusion
 
-- Most likely regime: **R2 — Credit / sovereign stress spillover / 信用 / 主权压力外溢**
-- Ensemble probability: **43.5%**
+- Most likely regime: **R1 — Bear steepening + dollar pressure / 熊市陡峭化 + 美元压力**
+- Ensemble probability: **54.6%**
 - Previous regime: R2
 - Model type: deterministic feature scoring + Markov prior + robust Student-t filter + change-point risk score
 
@@ -19,28 +19,28 @@
 
 | Indicator | Latest | 5D | 20D | 60D | Regime Signal |
 |---|---:|---:|---:|---:|---|
-| US 10Y yield | 5.070% | 16.0 bp | 16.0 bp | 30.0 bp | Long-end rate pressure |
-| US 30Y yield | 5.420% | 12.0 bp | 14.0 bp | 17.0 bp | Term premium / fiscal supply pressure |
-| DXY | 105.23 | 1.17% | 3.62% | 6.20% | Dollar pressure |
-| SPY | 739.18 | 3.14% | -3.60% | -2.80% | Broad risk asset |
-| QQQ | 672.16 | 6.03% | -2.86% | -6.07% | High-duration growth |
-| IWM | 276.71 | 2.92% | -2.57% | -4.54% | Small-cap financing sensitivity |
-| TLT | 79.87 | -2.88% | -2.31% | -1.47% | Long-duration bond stress |
-| EEM | 60.55 | 7.36% | -1.74% | -11.58% | EM dollar/rate transmission |
-| HYG | 76.33 | -0.25% | -1.54% | -2.42% | Credit market proxy |
-| LQD | 102.97 | -1.27% | -1.46% | -1.42% | Investment-grade bond ETF |
-| HY OAS | 3.48% | -29.0 bp | 16.0 bp | 77.0 bp | Credit spread stress |
-| IG OAS | 0.94% | -5.0 bp | 3.0 bp | 13.0 bp | Investment-grade credit stress |
-| IWM - SPY relative | n/a | n/a | 1.03 pp | n/a | Small-cap relative stress |
-| EEM - SPY relative | n/a | n/a | 1.87 pp | n/a | EM relative stress |
+| US 10Y yield | 5.080% | 23.0 bp | 13.0 bp | 30.0 bp | Long-end rate pressure |
+| US 30Y yield | 5.420% | 18.0 bp | 10.0 bp | 18.0 bp | Term premium / fiscal supply pressure |
+| DXY | 104.90 | 0.85% | 3.30% | 5.86% | Dollar pressure |
+| SPY | 728.08 | -0.03% | -0.67% | -3.69% | Broad risk asset |
+| QQQ | 654.41 | 0.53% | 1.14% | -7.56% | High-duration growth |
+| IWM | 275.80 | 0.73% | 1.78% | -3.89% | Small-cap financing sensitivity |
+| TLT | 80.51 | -0.94% | -1.73% | 0.49% | Long-duration bond stress |
+| EEM | 59.13 | 1.77% | 1.86% | -11.75% | EM dollar/rate transmission |
+| HYG | 76.35 | -0.34% | -1.20% | -1.95% | Credit market proxy |
+| LQD | 103.24 | -0.73% | -1.36% | -0.26% | Investment-grade bond ETF |
+| HY OAS | 3.48% | -29.0 bp | 0.0 bp | 78.0 bp | Credit spread stress |
+| IG OAS | 0.93% | -6.0 bp | 0.0 bp | 13.0 bp | Investment-grade credit stress |
+| IWM - SPY relative | n/a | n/a | 2.45 pp | n/a | Small-cap relative stress |
+| EEM - SPY relative | n/a | n/a | 2.53 pp | n/a | EM relative stress |
 
 ## 4. Ensemble Regime Probability
 
 | Regime | Ensemble Probability | Interpretation | 中文解释 |
 |---|---:|---|---|
-| R0 | 15.1% | High-rate absorption | 高利率吸收 |
-| R1 | 28.1% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
-| R2 | 43.5% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
+| R0 | 15.6% | High-rate absorption | 高利率吸收 |
+| R1 | 54.6% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
+| R2 | 16.6% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
 | R3 | 13.3% | Rate decline / policy repair | 利率下行 / 政策修复 |
 
 ## 5. Rule Engine Probability
@@ -60,22 +60,22 @@
 - Method: Student-t observation filter + Markov transition smoothing
 - Usable rows: 1270
 - Available feature count: 13
-- Top statistical regime: R2
+- Top statistical regime: R1
 - Warnings: State R2 has only 5 pseudo-labeled rows; using global robust scale.
 
 | Regime | Student-t Filter Probability | Interpretation | 中文解释 |
 |---|---:|---|---|
-| R0 | 0.0% | High-rate absorption | 高利率吸收 |
-| R1 | 0.1% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
-| R2 | 99.8% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
+| R0 | 1.4% | High-rate absorption | 高利率吸收 |
+| R1 | 88.1% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
+| R2 | 10.4% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
 | R3 | 0.0% | Rate decline / policy repair | 利率下行 / 政策修复 |
 
 ### Robust Change-Point / Transition Risk
 
 - Used: **True**
 - Risk level: **low**
-- Risk score: **13.5%**
-- Robust distance: 1.07
+- Risk score: **12.0%**
+- Robust distance: 0.94
 - Stress votes: 1/8
 - Warnings: none
 
