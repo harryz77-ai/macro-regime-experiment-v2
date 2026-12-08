@@ -1,65 +1,65 @@
 {
-  "fetch_time_utc": "2026-12-05T04:33:37.326182+00:00",
-  "previous_regime": "R2",
+  "fetch_time_utc": "2026-12-08T08:22:07.826832+00:00",
+  "previous_regime": "R1",
   "features": {
-    "us2y_level": 4.86,
-    "us10y_level": 5.08,
-    "us30y_level": 5.42,
-    "us10y_5d_change_bp": 23.000000000000043,
-    "us10y_20d_change_bp": 12.99999999999999,
-    "us10y_60d_change_bp": 29.999999999999982,
-    "us30y_5d_change_bp": 17.99999999999997,
-    "us30y_20d_change_bp": 9.999999999999964,
-    "us30y_60d_change_bp": 17.99999999999997,
+    "us2y_level": 4.79,
+    "us10y_level": 5.01,
+    "us30y_level": 5.37,
+    "us10y_5d_change_bp": 6.99999999999994,
+    "us10y_20d_change_bp": 10.999999999999943,
+    "us10y_60d_change_bp": 20.999999999999996,
+    "us30y_5d_change_bp": 4.0000000000000036,
+    "us30y_20d_change_bp": 8.999999999999986,
+    "us30y_60d_change_bp": 12.00000000000001,
     "curve_10y2y": 0.21999999999999975,
-    "curve_30y10y": 0.33999999999999986,
-    "hy_oas_level": 3.48,
-    "hy_oas_5d_change_bp": -29.000000000000004,
-    "hy_oas_20d_change_bp": 0.0,
-    "hy_oas_60d_change_bp": 77.99999999999999,
-    "ig_oas_level": 0.93,
-    "ig_oas_5d_change_bp": -5.999999999999995,
-    "ig_oas_20d_change_bp": 0.0,
-    "ig_oas_60d_change_bp": 13.0,
-    "dxy_latest": 104.89800262451172,
-    "dxy_5d_return": 0.8537645130688221,
-    "dxy_20d_return": 3.296897559961187,
-    "dxy_60d_return": 5.861344738389285,
-    "spy_latest": 728.0800170898438,
-    "spy_5d_return": -0.03295120715641753,
-    "spy_20d_return": -0.6712118567743897,
-    "spy_60d_return": -3.687108772324743,
-    "qqq_latest": 654.4099731445312,
-    "qqq_5d_return": 0.5253510747415646,
-    "qqq_20d_return": 1.1374678139886463,
-    "qqq_60d_return": -7.562989203205661,
-    "iwm_latest": 275.79998779296875,
-    "iwm_5d_return": 0.7341317014192938,
-    "iwm_20d_return": 1.7787204263135958,
-    "iwm_60d_return": -3.8858867085917903,
-    "tlt_latest": 80.51000213623047,
-    "tlt_5d_return": -0.9351477030001498,
-    "tlt_20d_return": -1.7331846254803551,
-    "tlt_60d_return": 0.48831923813057454,
-    "uup_latest": 30.010000228881836,
-    "uup_5d_return": 0.975776992690025,
-    "uup_20d_return": 3.769018498313814,
-    "uup_60d_return": 7.063858343676999,
-    "eem_latest": 59.130001068115234,
-    "eem_5d_return": 1.7728100190104623,
-    "eem_20d_return": 1.8604682950024598,
-    "eem_60d_return": -11.74626706251457,
-    "hyg_latest": 76.3499984741211,
-    "hyg_5d_return": -0.339384067561721,
-    "hyg_20d_return": -1.2034165629735027,
-    "hyg_60d_return": -1.9474422416778991,
-    "lqd_latest": 103.23999786376953,
-    "lqd_5d_return": -0.7307712848369841,
-    "lqd_20d_return": -1.3567798095290295,
-    "lqd_60d_return": -0.263737524005625,
-    "iwm_spy_20d_relative": 2.4499322830879855,
-    "eem_spy_20d_relative": 2.5316801517768495,
-    "qqq_spy_20d_relative": 1.808679670763036,
+    "curve_30y10y": 0.3600000000000003,
+    "hy_oas_level": 3.55,
+    "hy_oas_5d_change_bp": -13.000000000000034,
+    "hy_oas_20d_change_bp": 12.99999999999999,
+    "hy_oas_60d_change_bp": 89.99999999999999,
+    "ig_oas_level": 0.94,
+    "ig_oas_5d_change_bp": -3.0000000000000027,
+    "ig_oas_20d_change_bp": 0.9999999999999898,
+    "ig_oas_60d_change_bp": 13.99999999999999,
+    "dxy_latest": 104.7229995727539,
+    "dxy_5d_return": 0.0028632085712576583,
+    "dxy_20d_return": 3.0231165772217405,
+    "dxy_60d_return": 5.291575041953611,
+    "spy_latest": 721.1400146484375,
+    "spy_5d_return": -1.607265259018431,
+    "spy_20d_return": -1.9244058537106867,
+    "spy_60d_return": -5.411457061178471,
+    "qqq_latest": 644.1599731445312,
+    "qqq_5d_return": -2.1256629568594643,
+    "qqq_20d_return": -1.8198449757208301,
+    "qqq_60d_return": -9.798680421407745,
+    "iwm_latest": 271.44000244140625,
+    "iwm_5d_return": -0.7894750050890464,
+    "iwm_20d_return": -0.8148539762895868,
+    "iwm_60d_return": -5.794969522931758,
+    "tlt_latest": 80.62999725341797,
+    "tlt_5d_return": -1.079628094404561,
+    "tlt_20d_return": -1.5747081840345567,
+    "tlt_60d_return": 0.5260901546243479,
+    "uup_latest": 29.93000030517578,
+    "uup_5d_return": 0.33523426659567424,
+    "uup_20d_return": 2.746313654161203,
+    "uup_60d_return": 6.626293660753135,
+    "eem_latest": 58.029998779296875,
+    "eem_5d_return": -2.894912300579766,
+    "eem_20d_return": -2.1911394094671355,
+    "eem_60d_return": -14.460492464847874,
+    "hyg_latest": 76.16000366210938,
+    "hyg_5d_return": -0.6003642234183815,
+    "hyg_20d_return": -1.3854715114785199,
+    "hyg_60d_return": -2.166548994718287,
+    "lqd_latest": 103.20999908447266,
+    "lqd_5d_return": -0.7309821364887448,
+    "lqd_20d_return": -1.2627950925468312,
+    "lqd_60d_return": -0.2544893048869623,
+    "iwm_spy_20d_relative": 1.1095518774211,
+    "eem_spy_20d_relative": -0.26673355575644875,
+    "qqq_spy_20d_relative": 0.10456087798985658,
     "sovereign_spread_change_bp": null
   },
   "metadata": {
@@ -67,105 +67,105 @@
       "us2y": {
         "group": "fred",
         "source": "FRED:DGS2",
-        "latest_date": "2026-12-03",
-        "freshness": "Fresh",
+        "latest_date": "2026-12-04",
+        "freshness": "Acceptable",
         "error": null
       },
       "us10y": {
         "group": "fred",
         "source": "FRED:DGS10",
-        "latest_date": "2026-12-03",
-        "freshness": "Fresh",
+        "latest_date": "2026-12-04",
+        "freshness": "Acceptable",
         "error": null
       },
       "us30y": {
         "group": "fred",
         "source": "FRED:DGS30",
-        "latest_date": "2026-12-03",
-        "freshness": "Fresh",
+        "latest_date": "2026-12-04",
+        "freshness": "Acceptable",
         "error": null
       },
       "hy_oas": {
         "group": "fred",
         "source": "FRED:BAMLH0A0HYM2",
-        "latest_date": "2026-12-03",
-        "freshness": "Fresh",
+        "latest_date": "2026-12-04",
+        "freshness": "Acceptable",
         "error": null
       },
       "ig_oas": {
         "group": "fred",
         "source": "FRED:BAMLC0A0CM",
-        "latest_date": "2026-12-03",
-        "freshness": "Fresh",
+        "latest_date": "2026-12-04",
+        "freshness": "Acceptable",
         "error": null
       },
       "dxy": {
         "group": "yahoo",
         "source": "Yahoo:DX-Y.NYB",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-08",
         "freshness": "Fresh",
         "error": null
       },
       "spy": {
         "group": "yahoo",
         "source": "Yahoo:SPY",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-07",
         "freshness": "Fresh",
         "error": null
       },
       "qqq": {
         "group": "yahoo",
         "source": "Yahoo:QQQ",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-07",
         "freshness": "Fresh",
         "error": null
       },
       "iwm": {
         "group": "yahoo",
         "source": "Yahoo:IWM",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-07",
         "freshness": "Fresh",
         "error": null
       },
       "tlt": {
         "group": "yahoo",
         "source": "Yahoo:TLT",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-07",
         "freshness": "Fresh",
         "error": null
       },
       "uup": {
         "group": "yahoo",
         "source": "Yahoo:UUP",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-07",
         "freshness": "Fresh",
         "error": null
       },
       "eem": {
         "group": "yahoo",
         "source": "Yahoo:EEM",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-07",
         "freshness": "Fresh",
         "error": null
       },
       "hyg": {
         "group": "yahoo",
         "source": "Yahoo:HYG",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-07",
         "freshness": "Fresh",
         "error": null
       },
       "lqd": {
         "group": "yahoo",
         "source": "Yahoo:LQD",
-        "latest_date": "2026-12-04",
+        "latest_date": "2026-12-07",
         "freshness": "Fresh",
         "error": null
       }
     },
     "missing": [],
     "stale": [],
-    "latest_market_date": "2026-12-04",
+    "latest_market_date": "2026-12-08",
     "overall_freshness": "Fresh"
   },
   "rule_classification": {
@@ -193,25 +193,25 @@
       "R3": 0.10894939350083196
     },
     "markov_prior": {
-      "R0": 0.1,
-      "R1": 0.18,
-      "R2": 0.38,
-      "R3": 0.34
+      "R0": 0.25,
+      "R1": 0.43,
+      "R2": 0.18,
+      "R3": 0.14
     },
     "posterior_probability": {
-      "R0": 0.19260636734084632,
-      "R1": 0.4137594211080721,
-      "R2": 0.20381710577554074,
-      "R3": 0.18981710577554078
+      "R0": 0.24510636734084632,
+      "R1": 0.5012594211080721,
+      "R2": 0.1338171057755408,
+      "R3": 0.11981710577554078
     },
     "top_regime": "R1"
   },
   "student_t_filter": {
     "probability": {
-      "R0": 0.014485500426076022,
-      "R1": 0.8814938122286611,
-      "R2": 0.10402046909698506,
-      "R3": 2.1824827792877317e-07
+      "R0": 0.002239191206283336,
+      "R1": 0.0032984112225605644,
+      "R2": 0.9944621105104088,
+      "R3": 2.870607473202883e-07
     },
     "diagnostics": {
       "method": "Student-t observation filter + Markov transition smoothing",
@@ -244,20 +244,20 @@
         "R3": 156
       },
       "latest_log_likelihood": {
-        "R0": -34.80400241906441,
-        "R1": -31.240337450018917,
-        "R2": -32.75325198343157,
-        "R3": -45.61679107489184
+        "R0": -37.46230549963491,
+        "R1": -37.64326105763603,
+        "R2": -32.6694554960537,
+        "R3": -47.61724698851108
       },
-      "top_regime": "R1"
+      "top_regime": "R2"
     }
   },
   "change_point": {
     "method": "robust trailing-window abnormality score",
     "used": true,
-    "risk_score": 0.12022410040753086,
+    "risk_score": 0.10762718660454146,
     "risk_level": "low",
-    "distance": 0.9403468699000563,
+    "distance": 0.8092314069068633,
     "warnings": [],
     "stress_vote_count": 1,
     "stress_vote_total": 8,
@@ -279,22 +279,22 @@
   },
   "ensemble": {
     "probability": {
-      "R0": 0.15574543672499505,
-      "R1": 0.5456217794297739,
-      "R2": 0.16594469590949862,
-      "R3": 0.13268808793573256
+      "R0": 0.183798288407511,
+      "R1": 0.3347765313521705,
+      "R2": 0.39061110252281517,
+      "R3": 0.09081407771750324
     },
-    "top_regime": "R1",
+    "top_regime": "R2",
     "weights": {
       "rule": 0.6,
       "stat": 0.3,
       "change": 0.1
     },
     "change_risk_prior": {
-      "R0": 0.3583596619266444,
-      "R1": 0.32917983096332226,
-      "R2": 0.12448291715078641,
-      "R3": 0.18797758995924693
+      "R0": 0.3606271064111825,
+      "R1": 0.3303135532055913,
+      "R2": 0.11982205904368035,
+      "R3": 0.18923728133954584
     }
   },
   "alerts": {
