@@ -2,7 +2,7 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-11T12:10:41.976971+00:00
+- Fetch time UTC: 2026-12-12T12:23:05.253427+00:00
 - Latest market date: 2026-12-11
 - Overall data freshness: Fresh
 - Missing fields: none
@@ -11,7 +11,7 @@
 ## 2. Current Regime Conclusion
 
 - Most likely regime: **R2 — Credit / sovereign stress spillover / 信用 / 主权压力外溢**
-- Ensemble probability: **43.7%**
+- Ensemble probability: **45.8%**
 - Previous regime: R2
 - Model type: deterministic feature scoring + Markov prior + robust Student-t filter + change-point risk score
 
@@ -19,38 +19,38 @@
 
 | Indicator | Latest | 5D | 20D | 60D | Regime Signal |
 |---|---:|---:|---:|---:|---|
-| US 10Y yield | 4.920% | -15.0 bp | 4.0 bp | -4.0 bp | Long-end rate pressure |
-| US 30Y yield | 5.310% | -11.0 bp | 5.0 bp | -4.0 bp | Term premium / fiscal supply pressure |
-| DXY | 105.16 | 0.25% | 1.93% | 4.93% | Dollar pressure |
-| SPY | 703.50 | -4.83% | -7.41% | -6.47% | Broad risk asset |
-| QQQ | 632.60 | -5.89% | -8.37% | -10.14% | High-duration growth |
-| IWM | 264.13 | -4.55% | -6.70% | -6.97% | Small-cap financing sensitivity |
-| TLT | 81.55 | 2.10% | 1.18% | 2.07% | Long-duration bond stress |
-| EEM | 57.00 | -5.86% | -8.12% | -13.27% | EM dollar/rate transmission |
-| HYG | 75.95 | -0.50% | -1.30% | -1.71% | Credit market proxy |
-| LQD | 103.75 | 0.76% | 0.22% | 0.57% | Investment-grade bond ETF |
-| HY OAS | 3.65% | 17.0 bp | 35.0 bp | 95.0 bp | Credit spread stress |
-| IG OAS | 0.95% | 1.0 bp | 5.0 bp | 17.0 bp | Investment-grade credit stress |
-| IWM - SPY relative | n/a | n/a | 0.71 pp | n/a | Small-cap relative stress |
-| EEM - SPY relative | n/a | n/a | -0.71 pp | n/a | EM relative stress |
+| US 10Y yield | 4.930% | -15.0 bp | -5.0 bp | -4.0 bp | Long-end rate pressure |
+| US 30Y yield | 5.300% | -12.0 bp | -5.0 bp | -4.0 bp | Term premium / fiscal supply pressure |
+| DXY | 105.51 | 0.58% | 2.27% | 5.28% | Dollar pressure |
+| SPY | 705.29 | -3.13% | -6.85% | -7.29% | Broad risk asset |
+| QQQ | 640.57 | -2.11% | -6.92% | -10.56% | High-duration growth |
+| IWM | 263.25 | -4.55% | -5.46% | -7.77% | Small-cap financing sensitivity |
+| TLT | 81.78 | 1.58% | 2.99% | 1.23% | Long-duration bond stress |
+| EEM | 57.30 | -3.09% | -6.28% | -14.36% | EM dollar/rate transmission |
+| HYG | 76.12 | -0.30% | -0.60% | -1.86% | Credit market proxy |
+| LQD | 103.79 | 0.53% | 1.15% | -0.07% | Investment-grade bond ETF |
+| HY OAS | 3.76% | 28.0 bp | 56.0 bp | 106.0 bp | Credit spread stress |
+| IG OAS | 0.97% | 4.0 bp | 8.0 bp | 19.0 bp | Investment-grade credit stress |
+| IWM - SPY relative | n/a | n/a | 1.39 pp | n/a | Small-cap relative stress |
+| EEM - SPY relative | n/a | n/a | 0.57 pp | n/a | EM relative stress |
 
 ## 4. Ensemble Regime Probability
 
 | Regime | Ensemble Probability | Interpretation | 中文解释 |
 |---|---:|---|---|
-| R0 | 15.0% | High-rate absorption | 高利率吸收 |
-| R1 | 28.1% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
-| R2 | 43.7% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
-| R3 | 13.2% | Rate decline / policy repair | 利率下行 / 政策修复 |
+| R0 | 18.9% | High-rate absorption | 高利率吸收 |
+| R1 | 20.4% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
+| R2 | 45.8% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
+| R3 | 14.9% | Rate decline / policy repair | 利率下行 / 政策修复 |
 
 ## 5. Rule Engine Probability
 
 | Regime | Rule Posterior | Interpretation | 中文解释 |
 |---|---:|---|---|
-| R0 | 19.3% | High-rate absorption | 高利率吸收 |
-| R1 | 41.4% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
-| R2 | 20.4% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
-| R3 | 19.0% | Rate decline / policy repair | 利率下行 / 政策修复 |
+| R0 | 25.9% | High-rate absorption | 高利率吸收 |
+| R1 | 28.7% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
+| R2 | 23.4% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
+| R3 | 22.0% | Rate decline / policy repair | 利率下行 / 政策修复 |
 
 ## 6. Robust Statistical Layer
 
@@ -74,15 +74,15 @@
 
 - Used: **True**
 - Risk level: **low**
-- Risk score: **17.4%**
-- Robust distance: 1.35
-- Stress votes: 1/8
+- Risk score: **26.8%**
+- Robust distance: 1.63
+- Stress votes: 2/8
 - Warnings: none
 
 ## 7. Signal Evidence
 
 - **R0**: 10Y yield is high but not accelerating
-- **R1**: DXY strengthened over 20D; credit spread pressure is not yet disorderly
+- **R1**: DXY strengthened over 20D
 - **R2**: no strong evidence
 - **R3**: no strong evidence
 
