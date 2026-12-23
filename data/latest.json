@@ -1,30 +1,30 @@
 {
-  "fetch_time_utc": "2026-12-22T03:59:57.556695+00:00",
-  "previous_regime": "R1",
+  "fetch_time_utc": "2026-12-23T03:27:52.024522+00:00",
+  "previous_regime": "R0",
   "features": {
-    "us2y_level": 4.81,
-    "us10y_level": 4.98,
-    "us30y_level": 5.37,
-    "us10y_5d_change_bp": 10.000000000000053,
-    "us10y_20d_change_bp": -5.999999999999961,
-    "us10y_60d_change_bp": 2.000000000000046,
-    "us30y_5d_change_bp": 11.000000000000032,
-    "us30y_20d_change_bp": -3.000000000000025,
-    "us30y_60d_change_bp": 8.000000000000007,
-    "curve_10y2y": 0.17000000000000082,
-    "curve_30y10y": 0.3899999999999997,
-    "hy_oas_level": 3.65,
-    "hy_oas_5d_change_bp": -14.999999999999991,
-    "hy_oas_20d_change_bp": -10.999999999999988,
-    "hy_oas_60d_change_bp": 71.99999999999997,
-    "ig_oas_level": 0.97,
-    "ig_oas_5d_change_bp": -2.0000000000000018,
+    "us2y_level": 4.86,
+    "us10y_level": 5.02,
+    "us30y_level": 5.41,
+    "us10y_5d_change_bp": 15.999999999999925,
+    "us10y_20d_change_bp": 9.999999999999964,
+    "us10y_60d_change_bp": -9.000000000000075,
+    "us30y_5d_change_bp": 16.999999999999993,
+    "us30y_20d_change_bp": 10.000000000000053,
+    "us30y_60d_change_bp": 0.9999999999999787,
+    "curve_10y2y": 0.15999999999999925,
+    "curve_30y10y": 0.39000000000000057,
+    "hy_oas_level": 3.57,
+    "hy_oas_5d_change_bp": -28.000000000000025,
+    "hy_oas_20d_change_bp": -6.000000000000005,
+    "hy_oas_60d_change_bp": 54.999999999999986,
+    "ig_oas_level": 0.96,
+    "ig_oas_5d_change_bp": -5.000000000000004,
     "ig_oas_20d_change_bp": -1.0000000000000009,
-    "ig_oas_60d_change_bp": 15.999999999999993,
-    "dxy_latest": 106.2760009765625,
-    "dxy_5d_return": 0.33610537553951936,
-    "dxy_20d_return": 2.3754970387865226,
-    "dxy_60d_return": 5.255025940092217,
+    "ig_oas_60d_change_bp": 13.0,
+    "dxy_latest": 106.21299743652344,
+    "dxy_5d_return": 0.46632255971235104,
+    "dxy_20d_return": 1.8146067362317497,
+    "dxy_60d_return": 4.953557944122378,
     "spy_latest": 731.47998046875,
     "spy_5d_return": 5.224152645053892,
     "spy_20d_return": 6.386519307962923,
@@ -67,42 +67,42 @@
       "us2y": {
         "group": "fred",
         "source": "FRED:DGS2",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "us10y": {
         "group": "fred",
         "source": "FRED:DGS10",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "us30y": {
         "group": "fred",
         "source": "FRED:DGS30",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "hy_oas": {
         "group": "fred",
         "source": "FRED:BAMLH0A0HYM2",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "ig_oas": {
         "group": "fred",
         "source": "FRED:BAMLC0A0CM",
-        "latest_date": "2026-12-18",
+        "latest_date": "2026-12-21",
         "freshness": "Acceptable",
         "error": null
       },
       "dxy": {
         "group": "yahoo",
         "source": "Yahoo:DX-Y.NYB",
-        "latest_date": "2026-12-21",
+        "latest_date": "2026-12-22",
         "freshness": "Fresh",
         "error": null
       },
@@ -110,62 +110,62 @@
         "group": "yahoo",
         "source": "Yahoo:SPY",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "qqq": {
         "group": "yahoo",
         "source": "Yahoo:QQQ",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "iwm": {
         "group": "yahoo",
         "source": "Yahoo:IWM",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "tlt": {
         "group": "yahoo",
         "source": "Yahoo:TLT",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "uup": {
         "group": "yahoo",
         "source": "Yahoo:UUP",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "eem": {
         "group": "yahoo",
         "source": "Yahoo:EEM",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "hyg": {
         "group": "yahoo",
         "source": "Yahoo:HYG",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       },
       "lqd": {
         "group": "yahoo",
         "source": "Yahoo:LQD",
         "latest_date": "2026-12-21",
-        "freshness": "Fresh",
+        "freshness": "Acceptable",
         "error": null
       }
     },
     "missing": [],
     "stale": [],
-    "latest_market_date": "2026-12-21",
+    "latest_market_date": "2026-12-22",
     "overall_freshness": "Fresh"
   },
   "rule_classification": {
@@ -196,25 +196,25 @@
       "R3": 0.16947972443268056
     },
     "markov_prior": {
-      "R0": 0.25,
-      "R1": 0.43,
-      "R2": 0.18,
+      "R0": 0.55,
+      "R1": 0.25,
+      "R2": 0.06,
       "R3": 0.14
     },
     "posterior_probability": {
-      "R0": 0.3326696411284611,
-      "R1": 0.3956696411284611,
-      "R2": 0.11249889686183553,
+      "R0": 0.4376696411284611,
+      "R1": 0.3326696411284611,
+      "R2": 0.07049889686183554,
       "R3": 0.15916182088124237
     },
-    "top_regime": "R1"
+    "top_regime": "R0"
   },
   "student_t_filter": {
     "probability": {
-      "R0": 0.8846932804405137,
-      "R1": 0.06537098897113414,
-      "R2": 0.04985243111323106,
-      "R3": 8.329947512115766e-05
+      "R0": 0.3220074502391006,
+      "R1": 0.6342520159271845,
+      "R2": 0.043720989661724476,
+      "R3": 1.9544171990546965e-05
     },
     "diagnostics": {
       "method": "Student-t observation filter + Markov transition smoothing",
@@ -247,20 +247,20 @@
         "R3": 155
       },
       "latest_log_likelihood": {
-        "R0": -32.08594452996559,
-        "R1": -33.985898187318526,
-        "R2": -33.25878103974162,
-        "R3": -40.19849044653762
+        "R0": -31.699954456456,
+        "R1": -31.023235174321012,
+        "R2": -32.78910802530629,
+        "R3": -40.52965497602743
       },
-      "top_regime": "R0"
+      "top_regime": "R1"
     }
   },
   "change_point": {
     "method": "robust trailing-window abnormality score",
     "used": true,
-    "risk_score": 0.125965144380284,
+    "risk_score": 0.11363677869703809,
     "risk_level": "low",
-    "distance": 1.3233905736029796,
+    "distance": 1.241327157401823,
     "warnings": [],
     "stress_vote_count": 0,
     "stress_vote_total": 8,
@@ -282,27 +282,27 @@
   },
   "ensemble": {
     "probability": {
-      "R0": 0.5007423962103855,
-      "R1": 0.2898793950689943,
-      "R2": 0.09511577779314112,
-      "R3": 0.1142624309274789
+      "R0": 0.3951585577322601,
+      "R1": 0.42285465844695863,
+      "R2": 0.06762019582740908,
+      "R3": 0.11436658799337221
     },
-    "top_regime": "R0",
+    "top_regime": "R1",
     "weights": {
       "rule": 0.6,
       "stat": 0.3,
       "change": 0.1
     },
     "change_risk_prior": {
-      "R0": 0.3573262740115489,
-      "R1": 0.32866313700577443,
-      "R2": 0.12660710342070508,
-      "R3": 0.1874034855619716
+      "R0": 0.35954537983453316,
+      "R1": 0.3297726899172666,
+      "R2": 0.1220456081179041,
+      "R3": 0.1886363221302962
     }
   },
   "alerts": {
     "R1 continuation": "ON",
-    "R2 upgrade warning": "not confirmed",
+    "R2 upgrade warning": "ON",
     "R2 transition risk": "low",
     "R3 policy-repair signal": "not confirmed"
   }
