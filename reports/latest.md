@@ -2,7 +2,7 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-25T03:15:21.253936+00:00
+- Fetch time UTC: 2026-12-26T03:11:59.930672+00:00
 - Latest market date: 2026-12-24
 - Overall data freshness: Fresh
 - Missing fields: none
@@ -21,7 +21,7 @@
 |---|---:|---:|---:|---:|---|
 | US 10Y yield | 5.020% | 18.0 bp | 10.0 bp | -16.0 bp | Long-end rate pressure |
 | US 30Y yield | 5.410% | 17.0 bp | 12.0 bp | -6.0 bp | Term premium / fiscal supply pressure |
-| DXY | 106.06 | 0.01% | 2.31% | 4.55% | Dollar pressure |
+| DXY | 106.06 | 0.01% | 2.31% | 4.54% | Dollar pressure |
 | SPY | 740.23 | 3.27% | 3.62% | -2.62% | Broad risk asset |
 | QQQ | 680.84 | 2.19% | 7.59% | -7.81% | High-duration growth |
 | IWM | 268.07 | 1.19% | 0.11% | -3.14% | Small-cap financing sensitivity |
@@ -65,7 +65,7 @@
 
 | Regime | Student-t Filter Probability | Interpretation | 中文解释 |
 |---|---:|---|---|
-| R0 | 86.2% | High-rate absorption | 高利率吸收 |
+| R0 | 86.3% | High-rate absorption | 高利率吸收 |
 | R1 | 0.7% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
 | R2 | 13.1% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
 | R3 | 0.0% | Rate decline / policy repair | 利率下行 / 政策修复 |
