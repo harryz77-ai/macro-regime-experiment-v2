@@ -2,16 +2,16 @@
 
 ## 1. Timestamp
 
-- Fetch time UTC: 2026-12-26T03:11:59.930672+00:00
-- Latest market date: 2026-12-24
+- Fetch time UTC: 2026-12-29T04:46:06.270491+00:00
+- Latest market date: 2026-12-28
 - Overall data freshness: Fresh
 - Missing fields: none
 - Stale fields: none
 
 ## 2. Current Regime Conclusion
 
-- Most likely regime: **R0 — High-rate absorption / 高利率吸收**
-- Ensemble probability: **51.0%**
+- Most likely regime: **R1 — Bear steepening + dollar pressure / 熊市陡峭化 + 美元压力**
+- Ensemble probability: **39.3%**
 - Previous regime: R0
 - Model type: deterministic feature scoring + Markov prior + robust Student-t filter + change-point risk score
 
@@ -19,38 +19,38 @@
 
 | Indicator | Latest | 5D | 20D | 60D | Regime Signal |
 |---|---:|---:|---:|---:|---|
-| US 10Y yield | 5.020% | 18.0 bp | 10.0 bp | -16.0 bp | Long-end rate pressure |
-| US 30Y yield | 5.410% | 17.0 bp | 12.0 bp | -6.0 bp | Term premium / fiscal supply pressure |
-| DXY | 106.06 | 0.01% | 2.31% | 4.54% | Dollar pressure |
-| SPY | 740.23 | 3.27% | 3.62% | -2.62% | Broad risk asset |
-| QQQ | 680.84 | 2.19% | 7.59% | -7.81% | High-duration growth |
-| IWM | 268.07 | 1.19% | 0.11% | -3.14% | Small-cap financing sensitivity |
-| TLT | 79.67 | -0.73% | -2.34% | 4.11% | Long-duration bond stress |
-| EEM | 57.11 | -0.73% | 2.68% | -13.29% | EM dollar/rate transmission |
-| HYG | 76.37 | 0.70% | 0.88% | 0.94% | Credit market proxy |
-| LQD | 103.04 | 0.05% | -0.34% | 2.55% | Investment-grade bond ETF |
-| HY OAS | 3.55% | -34.0 bp | -22.0 bp | 43.0 bp | Credit spread stress |
-| IG OAS | 0.96% | -7.0 bp | -3.0 bp | 12.0 bp | Investment-grade credit stress |
-| IWM - SPY relative | n/a | n/a | -3.51 pp | n/a | Small-cap relative stress |
-| EEM - SPY relative | n/a | n/a | -0.94 pp | n/a | EM relative stress |
+| US 10Y yield | 5.040% | 5.0 bp | 19.0 bp | -20.0 bp | Long-end rate pressure |
+| US 30Y yield | 5.430% | 5.0 bp | 19.0 bp | -13.0 bp | Term premium / fiscal supply pressure |
+| DXY | 106.43 | 0.14% | 2.33% | 4.25% | Dollar pressure |
+| SPY | 738.58 | 1.54% | 1.74% | -3.01% | Broad risk asset |
+| QQQ | 678.67 | 0.29% | 4.43% | -8.38% | High-duration growth |
+| IWM | 267.21 | 0.15% | -2.01% | -3.84% | Small-cap financing sensitivity |
+| TLT | 79.67 | -0.83% | -1.18% | 3.79% | Long-duration bond stress |
+| EEM | 56.77 | -0.49% | -0.92% | -13.83% | EM dollar/rate transmission |
+| HYG | 76.29 | 0.33% | 0.65% | 0.80% | Credit market proxy |
+| LQD | 102.92 | -0.27% | -0.17% | 2.15% | Investment-grade bond ETF |
+| HY OAS | 3.53% | -18.0 bp | -24.0 bp | 29.0 bp | Credit spread stress |
+| IG OAS | 0.96% | -3.0 bp | -3.0 bp | 10.0 bp | Investment-grade credit stress |
+| IWM - SPY relative | n/a | n/a | -3.75 pp | n/a | Small-cap relative stress |
+| EEM - SPY relative | n/a | n/a | -2.66 pp | n/a | EM relative stress |
 
 ## 4. Ensemble Regime Probability
 
 | Regime | Ensemble Probability | Interpretation | 中文解释 |
 |---|---:|---|---|
-| R0 | 51.0% | High-rate absorption | 高利率吸收 |
-| R1 | 31.1% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
-| R2 | 8.5% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
-| R3 | 9.3% | Rate decline / policy repair | 利率下行 / 政策修复 |
+| R0 | 36.4% | High-rate absorption | 高利率吸收 |
+| R1 | 39.3% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
+| R2 | 18.2% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
+| R3 | 6.1% | Rate decline / policy repair | 利率下行 / 政策修复 |
 
 ## 5. Rule Engine Probability
 
 | Regime | Rule Posterior | Interpretation | 中文解释 |
 |---|---:|---|---|
-| R0 | 36.0% | High-rate absorption | 高利率吸收 |
-| R1 | 46.1% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
-| R2 | 5.5% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
-| R3 | 12.4% | Rate decline / policy repair | 利率下行 / 政策修复 |
+| R0 | 29.5% | High-rate absorption | 高利率吸收 |
+| R1 | 59.4% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
+| R2 | 4.2% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
+| R3 | 7.0% | Rate decline / policy repair | 利率下行 / 政策修复 |
 
 ## 6. Robust Statistical Layer
 
@@ -58,33 +58,33 @@
 
 - Used: **True**
 - Method: Student-t observation filter + Markov transition smoothing
-- Usable rows: 1270
+- Usable rows: 1269
 - Available feature count: 13
 - Top statistical regime: R0
 - Warnings: State R2 has only 5 pseudo-labeled rows; using global robust scale.
 
 | Regime | Student-t Filter Probability | Interpretation | 中文解释 |
 |---|---:|---|---|
-| R0 | 86.3% | High-rate absorption | 高利率吸收 |
-| R1 | 0.7% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
-| R2 | 13.1% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
+| R0 | 50.6% | High-rate absorption | 高利率吸收 |
+| R1 | 1.3% | Bear steepening + dollar pressure | 熊市陡峭化 + 美元压力 |
+| R2 | 48.1% | Credit / sovereign stress spillover | 信用 / 主权压力外溢 |
 | R3 | 0.0% | Rate decline / policy repair | 利率下行 / 政策修复 |
 
 ### Robust Change-Point / Transition Risk
 
 - Used: **True**
 - Risk level: **low**
-- Risk score: **14.1%**
-- Robust distance: 1.12
+- Risk score: **12.4%**
+- Robust distance: 0.97
 - Stress votes: 1/8
 - Warnings: none
 
 ## 7. Signal Evidence
 
 - **R0**: 10Y yield is high but not accelerating; equity resilience with stable credit
-- **R1**: DXY strengthened over 20D; IWM underperformed SPY over 20D; credit spread pressure is not yet disorderly
+- **R1**: DXY strengthened over 20D; IWM underperformed SPY over 20D; EEM underperformed SPY over 20D; credit spread pressure is not yet disorderly
 - **R2**: no strong evidence
-- **R3**: SPY and QQQ rallied over 20D
+- **R3**: no strong evidence
 
 ## 8. Markov Prior
 
